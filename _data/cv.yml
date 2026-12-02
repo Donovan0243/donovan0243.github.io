@@ -38,6 +38,10 @@
       ITER: Interaction-Aware Retrieval for Agentic Search. <i>WSDM 2027 Findings</i>.
       [<a href="https://arxiv.org/pdf/2608.27912" target="_blank">Paper</a>]
     - >-
+      Wang S., <b>Chen H.</b>, Yin Y., Zhuang S., Koopman B. &amp; Zuccon G. (2027).
+      Search, Inspect, Fetch: Exploiting Structure-Aware Boolean Retrieval for Deep-Search Agents. <i>EACL 2027</i>.
+      [<a href="https://arxiv.org/pdf/2608.02751" target="_blank">Paper</a>]
+    - >-
       <b>Chen H.</b>, Zhuang S., Yao Z., Zuccon G. &amp; Leelanupab T. (2026).
       Where Relevance Emerges: A Layer-Wise Study of Internal Attention for Zero-Shot Re-Ranking. <i>SIGIR 2026</i>.
       [<a href="https://dl.acm.org/doi/pdf/10.1145/3805712.3808558" target="_blank">Paper</a>]
@@ -45,10 +49,6 @@
       <b>Chen H.</b>, Zuccon G. &amp; Leelanupab T. (2025).
       Beyond GeneGPT: A Multi-Agent Architecture with Open-Source LLMs for Enhanced Genomic Question Answering. <i>SIGIR-AP 2025</i>.
       [<a href="https://dl.acm.org/doi/pdf/10.1145/3767695.3769488" target="_blank">Paper</a>]
-    - >-
-      Wang S., <b>Chen H.</b>, Yin Y., Zhuang S., Koopman B. &amp; Zuccon G. (2026).
-      Search, Inspect, Fetch: Exploiting Structure-Aware Boolean Retrieval for Deep-Search Agents. <i>arXiv:2608.02751</i>. (Under Review)
-      [<a href="https://arxiv.org/pdf/2608.02751" target="_blank">Paper</a>]
 
 - title: Work Experience
   type: time_table
