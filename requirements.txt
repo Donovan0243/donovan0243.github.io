@@ -1,3 +1,5 @@
 nbconvert
 pyyaml
 scholarly
+# scholarly still imports the bibtexparser 1.x API
+bibtexparser<2
