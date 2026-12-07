@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-12-03'
+  last_updated: '2026-12-07'
 papers:
   Iotk_v8AAAAJ:IjCSPb-OGe4C:
-    citations: 5
+    citations: 6
     title: 'Where Relevance Emerges: A Layer-Wise Study of Internal Attention for Zero-Shot Re-Ranking'
     year: '2026'
   Iotk_v8AAAAJ:LkGwnXOMwfcC:
-    citations: 5
+    citations: 4
     title: 'Search, inspect, fetch: Exploiting structure-aware Boolean retrieval for deep-search agents'
     year: '2026'
   Iotk_v8AAAAJ:YsMSGLbcyi4C:
@@ -14,6 +14,6 @@ papers:
     title: 'ITER: Interaction-Aware Retrieval for Agentic Search'
     year: '2026'
   Iotk_v8AAAAJ:d1gkVwhDpl0C:
-    citations: 8
+    citations: 9
     title: 'Beyond GeneGPT: a multi-agent architecture with open-source LLMs for enhanced genomic question answering'
     year: '2025'
